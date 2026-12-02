@@ -52,35 +52,40 @@ export interface Project {
 }
 
 export const projects: Project[] = [
-  {
-    title: "HonourWorld",
-    blurb:
-      "Built the React Native app solo — Redux state management, secure VTU transaction APIs, offline-tolerant flows — shipping 10k+ downloads on the Play Store.",
-    url: "https://play.google.com/store/apps/details?id=com.ng.honourworld",
-    image: "/honour_world_screenshot.png",
-  },
+  
+{
+  title: "HonourWorld",
+  blurb:
+    "Built the mobile app from the ground up, powering a digital platform for everyday transactions. Reached 10k+ downloads on the Google Play Store.",
+  url: "https://play.google.com/store/apps/details?id=com.ng.honourworld",
+  image: "/honour_world_screenshot.png",
+},
 
-  {
-    title: "Paystack",
-    blurb: "Engineered a engineer-accurate recreation of Paystack.",
-    url: "https://favour-paystack-fintech.vercel.app/",
-    image: "/paystack_landing.jpeg",
-    large: true,
-  },
-  {
-    title: "Skill Remit",
-    blurb:
-      "Implemented the marketplace backend and mobile client — artisan discovery, booking, and payment flows on Node.js services behind a React Native app.",
-    url: "https://play.google.com/store/apps/details?id=com.skillremitartisan",
-    image: "/skill_remit_screenshot.png",
-  },
-  {
-    title: "Oreno",
-    blurb:
-      "Designed and built the real-time core — websocket live updates, Redis-backed presence, and a PostgreSQL/Prisma data layer powering the daily standup workflow.",
-    url: "https://oreno.vercel.app/",
-    image: "/oreno_screenshot.app.jpeg",
-  },
+{
+  title: "Luma",
+  blurb:
+    "Built an event discovery platform that connects people with local experiences and gives organizers the tools to publish events, manage tickets, and grow their communities.",
+  url: "https://favour-luma.vercel.app/",
+  image: "/Screenshot_2-12-2026_13456_favour-luma.vercel.app.jpeg",
+  large: true,
+},
+
+{
+  title: "Skill Remit",
+  blurb:
+    "Built the backend and mobile experience for a service marketplace, helping customers discover skilled artisans, book services, and make payments through a seamless platform.",
+  url: "https://play.google.com/store/apps/details?id=com.skillremitartisan",
+  image: "/skill_remit_screenshot.png",
+},
+
+{
+  title: "Oreno",
+  blurb:
+    "Built a real-time team collaboration platform with live updates, instant presence tracking, and a reliable data layer to keep daily standups and team workflows in sync.",
+  url: "https://oreno.vercel.app/",
+  image: "/oreno_screenshot.app.jpeg",
+},
+
   {
     title: "StudyPadi",
     blurb:

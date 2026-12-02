@@ -19,19 +19,19 @@ export default function SelectedWork(): JSX.Element {
         {visibleProjects.map((project, index) => (
           <Reveal key={project.title} delay={(index % 2) * 80}>
             <a href={project.url} target="_blank" rel="noreferrer" className="group flex h-full flex-col">
-              <div className="overflow-hidden rounded-2xl bg-ink-card ring-1 ring-line transition duration-300 group-hover:ring-line-strong">
+              <div className="aspect-[16/10] overflow-hidden rounded-2xl bg-ink-card ring-1 ring-line transition duration-300 group-hover:ring-line-strong">
                 <img
                   src={project.image}
                   alt={project.title}
                   loading="lazy"
-                  className="h-auto w-full transition duration-500 group-hover:scale-[1.02]"
+                  className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.02]"
                 />
               </div>
               <div className="mt-3 flex w-full items-start justify-between gap-4">
                 <h3 className="text-base font-normal text-cream">{project.title}</h3>
                 <ArrowUpRight className="arrow-slide mt-0.5 h-4 w-4 shrink-0 text-neutral-300 transition group-hover:text-cream" />
               </div>
-              <p className="mt-1 text-sm leading-relaxed text-neutral-400">{project.blurb}</p>
+              <p className="mt-1 min-h-[4.5rem] line-clamp-3 text-sm leading-6 text-neutral-400">{project.blurb}</p>
             </a>
           </Reveal>
         ))}
