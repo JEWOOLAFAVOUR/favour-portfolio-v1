@@ -71,24 +71,7 @@ export default function Hero(): JSX.Element {
         <div className="mt-6 space-y-4 text-base font-light leading-relaxed text-neutral-300">
           {bio.map((paragraph, index) => (
             <Reveal key={index} delay={index * 90}>
-              <p>
-                {index === 0 ? (
-                  <>
-                    {paragraph.split("Ennovate Lab")[0]}
-                    <a
-                      href="https://www.ennovatelab.com/"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="underline decoration-neutral-500 underline-offset-4 transition hover:decoration-cream hover:text-cream"
-                    >
-                      Ennovate Lab
-                    </a>
-                    {paragraph.split("Ennovate Lab")[1]}
-                  </>
-                ) : (
-                  paragraph
-                )}
-              </p>
+              <p>{paragraph}</p>
             </Reveal>
           ))}
         </div>

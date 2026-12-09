@@ -8,7 +8,7 @@ export const profile = {
 };
 
 export const bio = [
-  "I'm a Software Engineer at Ennovate Lab, designing and building end-to-end mobile, web and backend applications that people rely on every day.",
+  "I'm a Full-Stack Software Engineer, designing and building end-to-end mobile, web and backend applications that people rely on every day.",
   "I've shipped products at real scale, building across fintech, education, commerce and mobile, with products processing live payments, apps reaching 10k+ downloads, and platforms serving 30,000+ users.",
 ];
 
@@ -193,7 +193,7 @@ export const archiveProjects: ArchiveProject[] = [
 
 export const experiences: Experience[] = [
   {
-    period: "October 2025 — Present",
+    period: "October 2025 — October 2026",
     company: "Ennovate Lab",
     title: "Software Engineer",
     url: "https://www.ennovatelab.com/",
