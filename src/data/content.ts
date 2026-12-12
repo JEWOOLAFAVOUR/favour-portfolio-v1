@@ -4,7 +4,7 @@ export const profile = {
   role: "Full-Stack Software Engineer",
   avatar: "/profile_pic.jpg",
   email: "jewoolafavour2020@gmail.com",
-  resume: "/Jewoola Favour Resume.pdf",
+  resume: "/Jewoola-Favour-Resume.pdf",
 };
 
 export const bio = [
