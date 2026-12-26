@@ -1,15 +1,16 @@
 export const profile = {
   name: "Jewoola Favour",
   firstName: "Favour",
-  role: "Full-Stack Software Engineer",
+  role: "Full-Stack Software Engineer | Building Digital Solutions for Businesses",
   avatar: "/profile_pic.jpg",
   email: "jewoolafavour2020@gmail.com",
   resume: "/Jewoola-Favour-Resume.pdf",
 };
 
 export const bio = [
-  "I'm a Full-Stack Software Engineer, designing and building end-to-end mobile, web and backend applications that people rely on every day.",
-  "I've shipped products at real scale, building across fintech, education, commerce and mobile, with products processing live payments, apps reaching 10k+ downloads, and platforms serving 30,000+ users.",
+  "I help businesses turn ideas and everyday operational problems into digital solutions that help them reach more customers, work smarter and grow.",
+  "I've built and shipped products with over 30,000 users, apps with 10,000+ downloads, and platforms processing live payments across fashion, fintech, education and commerce.",
+  "I bring that experience to businesses looking to build better digital experiences, streamline operations and make more of their opportunities.",
 ];
 
 export const socials = [
@@ -69,7 +70,13 @@ export const projects: Project[] = [
   image: "/Screenshot_2-12-2026_13456_favour-luma.vercel.app.jpeg",
   large: true,
 },
-
+{
+    title: "Irisi Fashion",
+    blurb:
+      "Developed the storefront from scratch — cart and checkout flows, SEO-ready product pages, and a fully responsive Tailwind UI tuned for conversion.",
+    url: "https://irisi-fashion.vercel.app/",
+    image: "/irisi_fashion_screenshot.png",
+  },
 {
   title: "Skill Remit",
   blurb:
@@ -77,7 +84,6 @@ export const projects: Project[] = [
   url: "https://play.google.com/store/apps/details?id=com.skillremitartisan",
   image: "/skill_remit_screenshot.png",
 },
-
 {
   title: "Oreno",
   blurb:
